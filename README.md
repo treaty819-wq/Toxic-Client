@@ -1,0 +1,55 @@
+# Juice Client
+
+A light Electron client for Kirka.io. Join our [discord](https://discord.gg/FjzAAdSjng) for support and update notifications.
+
+# Download
+
+- [Website](https://juice.irrvlo.xyz)
+- [Releases](https://github.com/irrvlo/juice-client/releases)
+
+Windows and MacOS releases are available. Linux will come if requested enough.
+
+# What features does this have?
+
+- Uncapped FPS
+- Resource Swapper
+- Userscripts
+- Automatic Updates
+- Discord Rich Presence
+- Custom Menu with Themes and Custom Keybinds
+- Permanent Crosshair
+- Custom Hitmarker (Using Links and Local File Paths)
+- Custom Kill Icon (Using Links and Local File Paths)
+- Custom CSS (Using Links and Local File Paths) with toggle
+- Rave Mode (RGB)
+- Hide Chat
+- Hide Interface
+- UI Animations Toggle
+- Skip Loading Screen
+- Interface Opacity and Bounds
+- Auto Fullscreen
+- Experimental Flags
+- Pack/Chest Auto Opener
+- Shift Clicking a username in Global Chat will open their profile
+- Map Images in Server List
+- Unofficial News in Lobby
+- No Pulp (aka smooth)
+
+## Hotkeys
+| Hotkey | Description |
+| ------ | ----------- |
+| F2 | Screenshot and copy to clipboard |
+| F4 | Return to https://kirka.io |
+| F5 | Reload |
+| F6 | Load URL |
+| F7 | Copy URL |
+| F11 | Fullscreen |
+| F12 & Ctrl + Shift + I | Open DevTools |
+
+# Is it safe?
+
+Juice Client is 100% completely safe to use. Releases are built directly with the source code using Github Workflows (Thanks Error!). If you face any issues, join our [discord](https://discord.gg/FjzAAdSjng) to report bugs.
+
+## Credits
+
+- irrvlo
